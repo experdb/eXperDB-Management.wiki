@@ -7,9 +7,9 @@
 
 ### eXperDB-Management Resources (KOREAN)
 * [주요기능]
-* [Architecture]
+* [아키텍처]
 
 ### eXperDB-Management Resources (ENGLISH)
-* [korea wiki page]
+* [Main Function]
 * [Architecture]
 
