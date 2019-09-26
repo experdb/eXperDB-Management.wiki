@@ -1,6 +1,6 @@
-Welcome to the eXperDB-Management wiki!
+## Welcome to the eXperDB-Management wiki!
 
 ### [FAQ]
 
-### NaverCafe()
+### NaverCafe(Community)
 * https://cafe.naver.com/psqlmaster
