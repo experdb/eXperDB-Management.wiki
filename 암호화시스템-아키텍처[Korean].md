@@ -1,1 +1,0 @@
-**eXperDB Encrypt Architecture**
